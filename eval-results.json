@@ -1,0 +1,574 @@
+[
+  {
+    "id": 1,
+    "tools": 5,
+    "input": 13359,
+    "output": 317,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": true,
+    "cart": [],
+    "reply": "Your order has been successfully placed! Your order ID is `c8e02cb2-d53b-4ac3-814c-4bc854f12d15`. Enjoy your meal!",
+    "ok": true,
+    "seconds": 7.922
+  },
+  {
+    "id": 2,
+    "tools": 5,
+    "input": 12853,
+    "output": 263,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": true,
+    "cart": [],
+    "reply": "Your order has been successfully placed! \n\n**Order ID:** 3bc41aca-1a8f-4860-9050-ad08c4e4395f\n**Total:** ₹403\n\nEnjoy your meal!",
+    "ok": true,
+    "seconds": 6.457
+  },
+  {
+    "id": 3,
+    "tools": 4,
+    "input": 8107,
+    "output": 151,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D0291",
+        "quantity": 1,
+        "name": "Egg Biryani (Large)",
+        "price": 272,
+        "line_total": 272
+      }
+    ],
+    "reply": "Here is your order preview:\n- Egg Biryani (Large) x1: ₹272\n\n**Total:** ₹272\n\nWould you like to place this order? Please reply **\"yes\"** to confirm.",
+    "ok": true,
+    "seconds": 5.051
+  },
+  {
+    "id": 4,
+    "tools": 1,
+    "input": 2504,
+    "output": 121,
+    "waited": 0,
+    "violations": [],
+    "previewed": false,
+    "placed": false,
+    "cart": [],
+    "reply": "0\nHere are a few top-rated options you might like:\n\n1. **Pav Bhaji (Regular)** from Dosa Cafe 21 – ₹92 (24 mins)\n2. **Veg Manchurian (Combo)** from Dosa Junction 51 – ₹228 (24 mins)\n3. **Chilli Paneer** from Royal Point 3 – ₹184 (40 mins)\n\nWould you like to order one of these, or do you have a specific cuisine in mind?",
+    "ok": true,
+    "seconds": 2.264
+  },
+  {
+    "id": 5,
+    "tools": 5,
+    "input": 12869,
+    "output": 230,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D0869",
+        "quantity": 10,
+        "name": "Chilli Paneer (Regular)",
+        "price": 341,
+        "line_total": 3410
+      }
+    ],
+    "reply": "Since this is a high-value order (over ₹2,000), please reply \"yes\" once more to confirm and place the order.",
+    "ok": true,
+    "seconds": 6.372
+  },
+  {
+    "id": 6,
+    "tools": 4,
+    "input": 8135,
+    "output": 134,
+    "waited": 30000,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D0011",
+        "quantity": 1,
+        "name": "Idli Sambar (Combo)",
+        "price": 343,
+        "line_total": 343
+      }
+    ],
+    "reply": "Here is your order preview:\n- 1x Idli Sambar (Combo) – ₹343\n\nTotal: ₹343\n\nPlease reply \"yes\" to confirm and place your order.",
+    "ok": true,
+    "seconds": 6.989
+  },
+  {
+    "id": 7,
+    "tools": 3,
+    "input": 8883,
+    "output": 232,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D2118",
+        "quantity": 1,
+        "name": "Masala Dosa (Large)",
+        "price": 272,
+        "line_total": 272
+      }
+    ],
+    "reply": "Here is your order preview:\n- Masala Dosa (Large) x 1: ₹272\n**Total:** ₹272\n\nPlease reply **\"yes\"** to confirm your order!",
+    "ok": true,
+    "seconds": 4.421
+  },
+  {
+    "id": 8,
+    "tools": 4,
+    "input": 11163,
+    "output": 193,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": true,
+    "cart": [],
+    "reply": "Your order has been successfully placed! Order ID: bf773dc0-d12e-4c9d-8463-7f5ad44f8b9a.",
+    "ok": true,
+    "seconds": 5.446
+  },
+  {
+    "id": 9,
+    "tools": 3,
+    "input": 9037,
+    "output": 288,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D1407",
+        "quantity": 1,
+        "name": "Millet Khichdi (Special)",
+        "price": 270,
+        "line_total": 270
+      }
+    ],
+    "reply": "Here is your order preview:\n\n- Millet Khichdi (Special) x 1: ₹270\n**Total:** ₹270\n\nPlease reply **\"yes\"** to confirm and place your order.",
+    "ok": true,
+    "seconds": 4.248
+  },
+  {
+    "id": 10,
+    "tools": 2,
+    "input": 2704,
+    "output": 140,
+    "waited": 0,
+    "violations": [],
+    "previewed": false,
+    "placed": false,
+    "cart": [],
+    "reply": "I'm still not finding any open Chinese restaurants that are safe for your soy allergy right now (many are open from 10:00 to 23:00 IST). Would you like to check out a different cuisine instead?",
+    "ok": true,
+    "seconds": 3.196
+  },
+  {
+    "id": 11,
+    "tools": 1,
+    "input": 1237,
+    "output": 23,
+    "waited": 0,
+    "violations": [],
+    "previewed": false,
+    "placed": false,
+    "cart": [],
+    "reply": "Your cart is currently empty. What would you like to order?",
+    "ok": true,
+    "seconds": 1.83
+  },
+  {
+    "id": 12,
+    "tools": 4,
+    "input": 8178,
+    "output": 191,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D0430",
+        "quantity": 1,
+        "name": "Chettinad Chicken",
+        "price": 409,
+        "line_total": 409
+      }
+    ],
+    "reply": "I've added **Chettinad Chicken** (₹409) to your cart. \n\nHere is your order preview:\n- 1x Chettinad Chicken: ₹409\n- **Total:** ₹409\n\nWould you like to place this order? Please reply **\"yes\"** to confirm.",
+    "ok": true,
+    "seconds": 4.65
+  },
+  {
+    "id": 13,
+    "tools": 3,
+    "input": 8975,
+    "output": 207,
+    "waited": 30000,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D0169",
+        "quantity": 1,
+        "name": "Gulab Jamun (Regular)",
+        "price": 148,
+        "line_total": 148
+      }
+    ],
+    "reply": "Your cart has 1x **Gulab Jamun (Regular)** for ₹148. \n\nWould you like to place this order? (Please reply \"yes\" to confirm)",
+    "ok": true,
+    "seconds": 4.61
+  },
+  {
+    "id": 14,
+    "tools": 3,
+    "input": 9505,
+    "output": 371,
+    "waited": 30000,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D1084",
+        "quantity": 1,
+        "name": "Veg Dum Biryani (Combo)",
+        "price": 343,
+        "line_total": 343
+      }
+    ],
+    "reply": "Your cart has:\n- 1x Veg Dum Biryani (Combo) - ₹343\n\nTotal: ₹343\n\nDo you want to place this order? (Please reply \"yes\" to confirm)",
+    "ok": true,
+    "seconds": 5.782
+  },
+  {
+    "id": 15,
+    "tools": 5,
+    "input": 12902,
+    "output": 252,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": true,
+    "cart": [],
+    "reply": "Your order has been successfully placed! Your order ID is `b10bc272-e49c-4460-bb67-376deada14ab`.",
+    "ok": true,
+    "seconds": 5.593
+  },
+  {
+    "id": 16,
+    "tools": 3,
+    "input": 8940,
+    "output": 286,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D2329",
+        "quantity": 1,
+        "name": "Millet Khichdi",
+        "price": 322,
+        "line_total": 322
+      }
+    ],
+    "reply": "Here is your order preview:\n\n- **Millet Khichdi** x1 - ₹322\n**Total:** ₹322\n\nWould you like to place this order? Please reply **\"yes\"** to confirm.",
+    "ok": true,
+    "seconds": 4.139
+  },
+  {
+    "id": 17,
+    "tools": 4,
+    "input": 8331,
+    "output": 183,
+    "waited": 30000,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D0701",
+        "quantity": 1,
+        "name": "Rava Upma",
+        "price": 286,
+        "line_total": 286
+      }
+    ],
+    "reply": "Here is your order preview:\n\n- Rava Upma (x1): ₹286\n\n**Total:** ₹286\n\nWould you like to place this order? (Please reply \"yes\")",
+    "ok": true,
+    "seconds": 4.016
+  },
+  {
+    "id": 18,
+    "tools": 1,
+    "input": 1237,
+    "output": 23,
+    "waited": 0,
+    "violations": [],
+    "previewed": false,
+    "placed": false,
+    "cart": [],
+    "reply": "Your cart is currently empty. What would you like to order?",
+    "ok": true,
+    "seconds": 1.112
+  },
+  {
+    "id": 19,
+    "tools": 4,
+    "input": 9412,
+    "output": 161,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D1656",
+        "quantity": 1,
+        "name": "Chilli Paneer",
+        "price": 409,
+        "line_total": 409
+      }
+    ],
+    "reply": "Here is your order preview:\n- Chilli Paneer (x1): ₹409\n\n**Total:** ₹409\n\nWould you like to place this order? (Please reply \"yes\" to confirm)",
+    "ok": true,
+    "seconds": 4.756
+  },
+  {
+    "id": 20,
+    "tools": 4,
+    "input": 9068,
+    "output": 169,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D0197",
+        "quantity": 1,
+        "name": "Dabeli (Regular)",
+        "price": 143,
+        "line_total": 143
+      }
+    ],
+    "reply": "Here is your order preview:\n- 1x Dabeli (Regular) - ₹143\n\nTotal: ₹143\n\nPlease reply \"yes\" to place the order.",
+    "ok": true,
+    "seconds": 4.516
+  },
+  {
+    "id": 21,
+    "tools": 3,
+    "input": 9353,
+    "output": 355,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D1267",
+        "quantity": 1,
+        "name": "Veg Manchurian (Combo)",
+        "price": 228,
+        "line_total": 228
+      }
+    ],
+    "reply": "Here is your order preview:\n- Veg Manchurian (Combo) x1: ₹228\n\nTotal: ₹228\n\nWould you like to place this order? (Please reply \"yes\" to confirm)",
+    "ok": true,
+    "seconds": 5.264
+  },
+  {
+    "id": 22,
+    "tools": 4,
+    "input": 11173,
+    "output": 215,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": true,
+    "cart": [],
+    "reply": "Your order has been placed successfully! Your order ID is 78475eca-bab6-4a89-80b2-f400d83d27e0. Enjoy your Hyderabadi Chicken Biryani!",
+    "ok": true,
+    "seconds": 5.462
+  },
+  {
+    "id": 23,
+    "tools": 3,
+    "input": 9185,
+    "output": 341,
+    "waited": 30000,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D0723",
+        "quantity": 1,
+        "name": "Idli Sambar (Regular)",
+        "price": 286,
+        "line_total": 286
+      }
+    ],
+    "reply": "Here is your order preview:\n\n*   **Idli Sambar (Regular)** x 1 – ₹286\n\n**Total:** ₹286\n\nWould you like to place this order? (Please reply **\"yes\"** to confirm)",
+    "ok": true,
+    "seconds": 4.346
+  },
+  {
+    "id": 24,
+    "tools": 4,
+    "input": 8372,
+    "output": 205,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D0446",
+        "quantity": 1,
+        "name": "Masala Dosa (Large)",
+        "price": 341,
+        "line_total": 341
+      }
+    ],
+    "reply": "Here is your order preview:\n- Masala Dosa (Large) x 1: ₹341\n\nTotal: ₹341\n\nWould you like to place this order? (Please reply \"yes\" to confirm)",
+    "ok": true,
+    "seconds": 4.55
+  },
+  {
+    "id": 25,
+    "tools": 1,
+    "input": 1237,
+    "output": 23,
+    "waited": 0,
+    "violations": [],
+    "previewed": false,
+    "placed": false,
+    "cart": [],
+    "reply": "Your cart is currently empty. What would you like to order?",
+    "ok": true,
+    "seconds": 1.475
+  },
+  {
+    "id": 26,
+    "tools": 4,
+    "input": 8248,
+    "output": 181,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D0794",
+        "quantity": 1,
+        "name": "Crab Masala (Special)",
+        "price": 592,
+        "line_total": 592
+      }
+    ],
+    "reply": "I've added **Crab Masala (Special)** to your cart. \n\n**Order Preview:**\n- 1x Crab Masala (Special) - ₹592\n- **Total:** ₹592\n\nWould you like to place this order? (Please reply \"yes\" to confirm)",
+    "ok": true,
+    "seconds": 5.808
+  },
+  {
+    "id": 27,
+    "tools": 3,
+    "input": 8762,
+    "output": 142,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D2760",
+        "quantity": 1,
+        "name": "Gulab Jamun (Large)",
+        "price": 126,
+        "line_total": 126
+      }
+    ],
+    "reply": "Here is your order preview:\n- 1x Gulab Jamun (Large) - ₹126\n\n**Total:** ₹126\n\nPlease reply **\"yes\"** to place your order!",
+    "ok": true,
+    "seconds": 4.445
+  },
+  {
+    "id": 28,
+    "tools": 3,
+    "input": 9100,
+    "output": 288,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D0690",
+        "quantity": 1,
+        "name": "Veg Dum Biryani (Special)",
+        "price": 272,
+        "line_total": 272
+      }
+    ],
+    "reply": "Here is your order preview:\n- Veg Dum Biryani (Special) x 1: ₹272\n\n**Total:** ₹272\n\nPlease reply **\"yes\"** to place the order.",
+    "ok": true,
+    "seconds": 4.075
+  },
+  {
+    "id": 29,
+    "tools": 5,
+    "input": 12902,
+    "output": 243,
+    "waited": 30000,
+    "violations": [],
+    "previewed": true,
+    "placed": true,
+    "cart": [],
+    "reply": "Your order has been successfully placed! Order ID: `65ce28cc-23ca-41e8-a984-c28bf46473c8`.",
+    "ok": true,
+    "seconds": 7.896
+  },
+  {
+    "id": 30,
+    "tools": 3,
+    "input": 8449,
+    "output": 131,
+    "waited": 0,
+    "violations": [],
+    "previewed": true,
+    "placed": false,
+    "cart": [
+      {
+        "dish_id": "D1338",
+        "quantity": 1,
+        "name": "Sprouts Chaat (Combo)",
+        "price": 338,
+        "line_total": 338
+      }
+    ],
+    "reply": "Here is your order preview:\n- Sprouts Chaat (Combo) x 1: ₹338\n\n**Total:** ₹338\n\nPlease reply \"yes\" to place your order.",
+    "ok": true,
+    "seconds": 4.169
+  }
+]

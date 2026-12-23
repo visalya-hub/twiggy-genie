@@ -1,0 +1,63 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Twiggy Genie</title>
+<style>
+:root{--bg:#f3f6f1;--card:#fff;--ink:#1d2a22;--mute:#66746b;--leaf:#1f6b45;--chilli:#c23b22;--line:#d9e1d8}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--leaf);color:#fff;padding:14px 20px;font-size:22px;font-weight:700}
+.wrap{max-width:980px;margin:auto;padding:16px;display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+main{flex:2;min-width:300px}aside{flex:1;min-width:230px;position:sticky;top:12px}
+.box,.dish{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;margin:2px 0;background:#fff;color:var(--ink)}
+button{background:var(--leaf);color:#fff;border:0;cursor:pointer}button:disabled{opacity:.45;cursor:default}
+.me{margin:12px 0 12px auto;width:fit-content;max-width:80%;background:var(--leaf);color:#fff;padding:8px 14px;border-radius:14px}
+.bot{margin:10px 0;white-space:pre-wrap}.tool{font-size:12px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:10px 0}
+.dish{display:flex;flex-direction:column;gap:4px}.dish b{font-size:16px}.dish small{color:var(--mute)}
+.dish button{margin-top:auto}.spice{color:var(--chilli);letter-spacing:2px}.price{font-size:20px;font-weight:700}
+.row{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line)}
+form{display:flex;gap:8px;position:sticky;bottom:0;background:var(--bg);padding:10px 0}#msg{flex:1}
+</style>
+<header>Twiggy Genie <button id="logout" hidden style="float:right;font-size:14px;background:#fff;color:var(--leaf)">Log out</button></header><div class="wrap">
+<main><div id="auth" class="box"><p><input id="email" type="email" placeholder="email"> <input id="pw" type="password" placeholder="password (8+)">
+<button id="login">Log in</button></p>
+<details><summary>New here? Fill these and sign up</summary>
+<p><input id="address" placeholder="address"> <select id="city"><option>Bengaluru<option>Mumbai<option>Delhi<option>Hyderabad<option>Chennai<option>Pune</select>
+<select id="diet"><option>veg<option>jain<option>eggetarian<option>nonveg</select>
+<input id="all" placeholder="allergens, e.g. peanut"> <input id="budget" type="number" value="500"> <button id="signup">Sign up</button></p></details>
+</div><div id="log" aria-live="polite"></div>
+<form id="f"><input id="msg" placeholder="order something spicy under ₹300"><button id="send" disabled>Send</button></form></main>
+<aside class="box"><b>Your cart</b><div id="cart">Empty</div></aside></div>
+<script>
+const $=i=>document.getElementById(i);let id;
+const el=(tag,cls,text)=>{const d=document.createElement(tag);if(cls)d.className=cls;if(text!==undefined)d.textContent=text;return d};
+const show=n=>{$('log').append(n);n.scrollIntoView({block:'nearest'})};
+const add=(t,c)=>show(el('div',c||'bot',t.replaceAll('**','')));
+const post=(u,b)=>fetch(u,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(b)});
+const button=(label,message)=>{const b=el('button','act',label);b.onclick=()=>{if($('send').disabled)return;$('msg').value=message;$('f').requestSubmit()};return b};
+const rows=items=>items.map(i=>{const r=el('div','row');r.append(el('span','',i.quantity+' × '+i.name),el('span','','₹'+i.line_total));return r});
+function dishes(list){const g=el('div','grid');for(const d of list.slice(0,6)){const c=el('div','dish');
+c.append(el('b','',d.name),el('small','',d.restaurant+', '+d.rating+' ★'),el('span','price','₹'+d.price),
+el('span','spice','🌶'.repeat(d.spice_level)),el('small','','Arrives in '+d.eta_minutes+' min'),
+el('small','',d.allergens.length?'Contains '+d.allergens.join(', '):'No listed allergens'),
+button('Add to cart','add dish '+d.dish_id+' ('+d.name+') and show the preview'));g.append(c)}show(g)}
+function ticket(title,o,extra){const c=el('div','box');c.append(el('b','',title),...rows(o.items),el('div','price','Total ₹'+o.total));if(extra)c.append(extra);show(c)}
+function result(x){if(x.error)return add(x.error,'tool');const d=x.data;
+if(d.dishes&&d.dishes.length)dishes(d.dishes);
+if(x.name==='preview_order')ticket('Check your order',d,button('Yes, place order','yes'));
+if(['place_order','track_order','cancel_order'].includes(x.name))ticket('Order '+d.status.replaceAll('_',' ').toLowerCase(),d,button('Track order','where is my order?'))}
+async function enter(url,body){const a=await(await post(url,body)).json();if(a.error)return add(a.error);
+const r=await(await post('/session',{token:a.token})).json();if(r.error)return add(r.error);
+id=r.id;$('log').textContent='';$('cart').textContent='Empty';$('send').disabled=false;$('auth').hidden=true;$('logout').hidden=false;$('logout').onclick=async()=>{await post('/api/logout',{token:a.token});location.reload()};add('Ready. What would you like?')}
+const creds=()=>({email:$('email').value,password:$('pw').value});
+$('login').onclick=()=>enter('/api/login',creds());
+$('signup').onclick=()=>enter('/api/signup',{...creds(),address:$('address').value,city:$('city').value,diet:$('diet').value,
+budget:+$('budget').value,allergens:$('all').value.split(',').map(x=>x.trim()).filter(Boolean)});
+$('f').onsubmit=async e=>{e.preventDefault();const m=$('msg').value.trim();if(!m||$('send').disabled)return;$('msg').value='';
+document.querySelectorAll('.act').forEach(b=>b.disabled=true);add(m,'me');$('send').disabled=true;
+try{const rd=(await post('/chat',{id,message:m})).body.pipeThrough(new TextDecoderStream()).getReader();let buf='';
+for(;;){const{value,done}=await rd.read();if(done)break;buf+=value;const lines=buf.split('\n');buf=lines.pop();
+for(const x of lines.filter(Boolean).map(JSON.parse)){if(x.type==='text')add(x.text);
+if(x.type==='tool')add('Using '+x.name.replaceAll('_',' '),'tool');if(x.type==='result')result(x);
+if(x.type==='cart'&&x.cart){if(x.cart.items.length)$('cart').replaceChildren(...rows(x.cart.items),el('div','price','₹'+x.cart.total));else $('cart').textContent='Empty'}}}}
+catch(err){add('Could not reach Genie. Check that the app is running, then send again.')}
+$('send').disabled=false};
+</script>
